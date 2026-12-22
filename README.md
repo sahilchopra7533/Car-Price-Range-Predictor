@@ -130,5 +130,3 @@ The following screenshots show the Car Price Range Predictor interface and examp
 
 ![Car Price Predictor screenshot 5](assets/Screenshot%202026-12-21%20215129.png)
 
-![Car Price Predictor screenshot 6](assets/Screenshot%202026-12-21%20215129.png)
-
