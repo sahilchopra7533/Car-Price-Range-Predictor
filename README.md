@@ -115,3 +115,9 @@ The training script uses an 80/20 train-test split with stratification. It repor
 **Sahil Chopra**
 
 [GitHub Profile](https://github.com/sahilchopra7533)
+
+## Screenshots
+
+![Car Price Range Predictor application showcase](assets/github-showcase.jpg)
+
+The showcase includes the vehicle input form, category predictions, and class-probability breakdown. The project predicts Budget, Mid-range, or Luxury categories; its dataset is synthetic and displayed USD ranges are illustrative, not verified market valuations.
