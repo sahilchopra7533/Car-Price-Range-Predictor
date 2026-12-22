@@ -115,3 +115,20 @@ The training script uses an 80/20 train-test split with stratification. It repor
 **Sahil Chopra**
 
 [GitHub Profile](https://github.com/sahilchopra7533)
+
+## Screenshots
+
+The following screenshots show the Car Price Range Predictor interface and example predictions.
+
+![Car Price Predictor screenshot 1](assets/Screenshot%202026-12-21%20214955.png)
+
+![Car Price Predictor screenshot 2](assets/Screenshot%202026-12-21%20215023.png)
+
+![Car Price Predictor screenshot 3](assets/Screenshot%202026-12-21%20215108.png)
+
+![Car Price Predictor screenshot 4](assets/Screenshot%202026-12-21%20215119.png)
+
+![Car Price Predictor screenshot 5](assets/Screenshot%202026-12-21%20215129.png)
+
+![Car Price Predictor screenshot 6](assets/Screenshot%202026-12-21%20215129.png)
+
